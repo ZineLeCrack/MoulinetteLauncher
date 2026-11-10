@@ -1,0 +1,9 @@
+$> ./user_exe "01234567890123456789" "307"
+$> diff -U 3 user_output test6.output | cat -e
+--- user_output	2026-11-10 15:54:54.940908015 +0100$
++++ test6.output	2026-10-22 08:42:46.718152188 +0200$
+@@ -1 +1 @@$
+-34567890123456789$
+\ No newline at end of file$
++(null)$
+\ No newline at end of file$
